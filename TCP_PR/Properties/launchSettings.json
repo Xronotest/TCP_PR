@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "server": {
+      "commandName": "Project",
+      "commandLineArgs": "server"
+    },
+    "chat-server": {
+      "commandName": "Project",
+      "commandLineArgs": "chat-server"
+    }
+  }
+}
